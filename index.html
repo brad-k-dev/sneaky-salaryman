@@ -3,12 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>칼퇴 대작전 · Sneaky Salaryman</title>
+<title>칼퇴 대작전 · Sneaky Salaryman | 픽셀 잠입 게임</title>
 <meta name="description" content="오늘도 들키지 않고 칼퇴한다! 엄마, 부장님, CCTV, 사장님의 시선을 피해 99단계를 돌파하는 픽셀 잠입 게임. / A pixel stealth game about clocking out on time.">
-<meta property="og:title" content="칼퇴 대작전 · Sneaky Salaryman">
+<meta property="og:title" content="칼퇴 대작전 · Sneaky Salaryman | 픽셀 잠입 게임">
 <meta property="og:description" content="들키면 끝! 직장인 잠입 퍼즐 / Don't get caught by the boss.">
-<meta property="og:image" content="icon.png">
-<meta name="apple-itunes-app" content="app-id=6819158926">
 <link rel="icon" href="icon-small.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri/dist/galmuri.css">
 <style>
@@ -47,6 +45,14 @@
     .shots { grid-template-columns: repeat(2, 1fr); }
   }
 </style>
+<link rel="canonical" href="https://brad-k-dev.github.io/sneaky-salaryman/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Offtask Lab">
+<meta property="og:url" content="https://brad-k-dev.github.io/sneaky-salaryman/">
+<meta property="og:image" content="https://brad-k-dev.github.io/sneaky-salaryman/icon.png">
+<meta name="twitter:card" content="summary">
+<meta name="apple-itunes-app" content="app-id=6819158926">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "칼퇴 대작전", "alternateName": "Sneaky Salaryman", "description": "들키면 끝! 직장인 잠입 퍼즐", "url": "https://brad-k-dev.github.io/sneaky-salaryman/", "installUrl": "https://apps.apple.com/app/id6819158926", "image": "https://brad-k-dev.github.io/sneaky-salaryman/icon.png", "operatingSystem": "iOS", "applicationCategory": "GameApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "publisher": {"@type": "Organization", "name": "Offtask Lab", "url": "https://brad-k-dev.github.io/"}}</script>
 </head>
 <body data-lang="ko">
 <div class="wrap">
@@ -109,7 +115,7 @@
   </section>
 
   <footer>
-    © 2026 Brad Kim ·
+    © 2026 Brad Kim · <a href="https://brad-k-dev.github.io/">Offtask Lab</a> ·
     <a data-keep-lang href="privacy.html"><span lang="ko">개인정보처리방침</span><span lang="en">Privacy Policy</span></a> ·
     <a href="mailto:offtasklab@gmail.com">offtasklab@gmail.com</a>
   </footer>
@@ -117,7 +123,7 @@
 <script>
   // Language: ?lang=en|ko → saved choice → Korean.
   (function () {
-    var titles = { ko: "칼퇴 대작전 · Sneaky Salaryman", en: "Sneaky Salaryman · 칼퇴 대작전" };
+    var titles = { ko: "칼퇴 대작전 · Sneaky Salaryman | 픽셀 잠입 게임", en: "Sneaky Salaryman · 칼퇴 대작전 | Pixel Stealth Game" };
     function saved() { try { return localStorage.getItem("lang"); } catch (e) { return null; } }
     function set(lang, persist) {
       if (lang !== "en") lang = "ko";
